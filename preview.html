@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewards Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="phone">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <div class="bg-grid"></div>
+
+        <div class="app-bar" id="appBar">
+          <div class="greeting">
+            <span class="greeting-time">GOOD MORNING</span>
+            <span class="greeting-name">Kyle</span>
+          </div>
+          <div class="avatar">K</div>
+        </div>
+
+        <div class="scroll-area" id="scrollArea">
+
+          <div class="balance-card" id="balanceCard">
+            <div class="balance-top">
+              <div class="balance-left">
+                <span class="card-label">REWARD POINTS</span>
+                <span class="balance-num" id="balanceNum">0</span>
+                <div class="balance-equiv">
+                  <span class="dot"></span>
+                  <span class="equiv-text">R48.50 equivalent</span>
+                </div>
+              </div>
+              <div class="ring-wrap">
+                <svg class="ring-svg" viewBox="0 0 88 88">
+                  <circle class="ring-track" cx="44" cy="44" r="36"/>
+                  <circle class="ring-progress" id="ringProgress" cx="44" cy="44" r="36"/>
+                </svg>
+                <div class="ring-label">
+                  <span class="ring-pct" id="ringPct">0%</span>
+                  <span class="ring-sub">to Gold</span>
+                </div>
+              </div>
+            </div>
+            <div class="balance-rows">
+              <div class="balance-row">
+                <div class="row-left"><div class="row-bar" style="background:#7C3AED"></div><span>Airtime</span></div>
+                <span class="row-val">R12.00</span>
+              </div>
+              <div class="balance-row">
+                <div class="row-left"><div class="row-bar" style="background:#0EA5E9"></div><span>Data</span></div>
+                <span class="row-val">3.2 GB</span>
+              </div>
+              <div class="balance-row">
+                <div class="row-left"><div class="row-bar" style="background:#C9A84C"></div><span>Vouchers</span></div>
+                <span class="row-val">2 active</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-label">YOUR REWARDS</div>
+
+          <div class="reward-row" id="rewardRow">
+            <div class="reward-card" data-color="#0EA5E9" style="--c:#0EA5E9">
+              <div class="rc-top">
+                <div class="rc-badge" style="background:rgba(14,165,233,0.12)"><span style="color:#0EA5E9">5GB</span></div>
+                <div class="rc-cost" style="border-color:rgba(14,165,233,0.3);color:#0EA5E9">1 200 pts</div>
+              </div>
+              <div class="rc-title">5GB Data Bundle</div>
+              <div class="rc-divider" style="background:rgba(14,165,233,0.2)"></div>
+              <div class="rc-action" style="color:rgba(14,165,233,0.7)">REDEEM →</div>
+            </div>
+            <div class="reward-card" data-color="#7C3AED" style="--c:#7C3AED">
+              <div class="rc-top">
+                <div class="rc-badge" style="background:rgba(124,58,237,0.12)"><span style="color:#7C3AED">R50</span></div>
+                <div class="rc-cost" style="border-color:rgba(124,58,237,0.3);color:#7C3AED">800 pts</div>
+              </div>
+              <div class="rc-title">R50 Airtime Top-Up</div>
+              <div class="rc-divider" style="background:rgba(124,58,237,0.2)"></div>
+              <div class="rc-action" style="color:rgba(124,58,237,0.7)">REDEEM →</div>
+            </div>
+            <div class="reward-card" data-color="#059669" style="--c:#059669">
+              <div class="rc-top">
+                <div class="rc-badge" style="background:rgba(5,150,105,0.12)"><span style="color:#059669">∞</span></div>
+                <div class="rc-cost" style="border-color:rgba(5,150,105,0.3);color:#059669">500 pts</div>
+              </div>
+              <div class="rc-title">Free Night Data</div>
+              <div class="rc-divider" style="background:rgba(5,150,105,0.2)"></div>
+              <div class="rc-action" style="color:rgba(5,150,105,0.7)">REDEEM →</div>
+            </div>
+            <div class="reward-card" data-color="#C9A84C" style="--c:#C9A84C">
+              <div class="rc-top">
+                <div class="rc-badge" style="background:rgba(201,168,76,0.12)"><span style="color:#C9A84C">★</span></div>
+                <div class="rc-cost" style="border-color:rgba(201,168,76,0.3);color:#C9A84C">2 000 pts</div>
+              </div>
+              <div class="rc-title">Jackpot Draw Entry</div>
+              <div class="rc-divider" style="background:rgba(201,168,76,0.2)"></div>
+              <div class="rc-action" style="color:rgba(201,168,76,0.7)">REDEEM →</div>
+            </div>
+          </div>
+
+          <div class="section-label" style="margin-top:24px">RECENT ACTIVITY</div>
+
+          <div class="tx-list" id="txList">
+            <div class="tx-item">
+              <div class="tx-icon" style="background:rgba(124,58,237,0.1)"><span class="tx-arrow up">↑</span></div>
+              <div class="tx-info"><span class="tx-title">Spin &amp; Win — Daily</span><span class="tx-time">2 min ago</span></div>
+              <span class="tx-amt credit">+120 pts</span>
+            </div>
+            <div class="tx-item">
+              <div class="tx-icon" style="background:rgba(14,165,233,0.1)"><span class="tx-arrow down">↓</span></div>
+              <div class="tx-info"><span class="tx-title">5GB Data Redeemed</span><span class="tx-time">Yesterday</span></div>
+              <span class="tx-amt debit">−1 200 pts</span>
+            </div>
+            <div class="tx-item">
+              <div class="tx-icon" style="background:rgba(5,150,105,0.1)"><span class="tx-arrow up">↑</span></div>
+              <div class="tx-info"><span class="tx-title">Airtime Purchase</span><span class="tx-time">2 days ago</span></div>
+              <span class="tx-amt credit">+80 pts</span>
+            </div>
+            <div class="tx-item">
+              <div class="tx-icon" style="background:rgba(201,168,76,0.1)"><span class="tx-arrow down">↓</span></div>
+              <div class="tx-info"><span class="tx-title">Jackpot Entry</span><span class="tx-time">3 days ago</span></div>
+              <span class="tx-amt debit">−2 000 pts</span>
+            </div>
+            <div class="tx-item">
+              <div class="tx-icon" style="background:rgba(124,58,237,0.1)"><span class="tx-arrow up">↑</span></div>
+              <div class="tx-info"><span class="tx-title">Monthly Bonus</span><span class="tx-time">Last week</span></div>
+              <span class="tx-amt credit">+500 pts</span>
+            </div>
+          </div>
+
+          <div style="height:90px"></div>
+        </div>
+
+        <div class="fab-wrap">
+          <button class="fab" id="fab">
+            <span class="fab-icon" id="fabIcon">◎</span>
+            <span class="fab-text" id="fabText">DAILY SPIN</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="preview.js"></script>
+</body>
+</html>
